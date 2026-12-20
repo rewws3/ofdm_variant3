@@ -1,0 +1,6 @@
+function add_zero_note()
+% ADD_ZERO_NOTE Обозначение нулевого числа ошибок на логарифмическом графике.
+text(0.98,0.98,'Пустой треугольник: 0 ошибок; уровень 1/N_{бит}', ...
+    'Units','normalized','FontSize',8,'BackgroundColor','w', ...
+    'VerticalAlignment','top','HorizontalAlignment','right');
+end
